@@ -1,0 +1,40 @@
+@{
+    ViewData["Title"] = "Product Category";
+}
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-8 mx-auto">
+            <div class="card shadow">
+                <div class="card-header bg-success text-white">
+                    <h4 class="mb-0">Danh Mục Sản Phẩm (Product Category)</h4>
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-success" role="alert">
+                        <h5>Category = @(ViewBag.CategoryName ?? "Không có")</h5>
+                    </div>
+
+                    <hr />
+
+                    <h6>Giải Thích:</h6>
+                    <ul>
+                        <li>Tham số <strong>name</strong> được truyền từ <strong>Query String</strong></li>
+                        <li>Route pattern: <code>/Product/Category?name=...</code></li>
+                        <li>Ví dụ URL: <code>/Product/Category?name=Laptop</code></li>
+                        <li>ASP.NET Core tự động bind query parameter vào method parameter cùng tên</li>
+                    </ul>
+
+                    <div class="mt-4">
+                        <h6>Thử các URL khác:</h6>
+                        <ul class="list-unstyled">
+                            <li><a href="/Product/Category?name=Laptop" class="btn btn-sm btn-outline-success">/Product/Category?name=Laptop</a></li>
+                            <li><a href="/Product/Category?name=Phone" class="btn btn-sm btn-outline-success">/Product/Category?name=Phone</a></li>
+                            <li><a href="/Product/Category?name=Tablet" class="btn btn-sm btn-outline-success">/Product/Category?name=Tablet</a></li>
+                            <li><a href="/Product/Category" class="btn btn-sm btn-outline-success">/Product/Category (no param)</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

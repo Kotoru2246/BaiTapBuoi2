@@ -1,0 +1,13 @@
+@model WebApplication3.Models.Student
+
+@{
+    ViewData["Title"] = "Student Info";
+}
+
+<h1>Thông tin Sinh viên</h1>
+
+<div>
+    <p><strong>Tên:</strong> @ViewBag.Name</p>
+    <p><strong>Tuổi:</strong> @ViewData["Age"]</p>
+    <p><strong>Ngành:</strong> @Model.Major</p>
+</div>
